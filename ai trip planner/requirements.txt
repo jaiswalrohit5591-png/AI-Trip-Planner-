@@ -1,4 +1,4 @@
 streamlit
-groq
+request
 python-dotenv
-requests
+groq
